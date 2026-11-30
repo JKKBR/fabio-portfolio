@@ -1,4 +1,3 @@
-cat > src/components/TechnicalReportCaseStudy.tsx <<'EOF'
 const serviceFlow = [
   "Configurar os dados profissionais",
   "Criar uma nova Ordem de Serviço",
@@ -383,4 +382,4 @@ export function TechnicalReportCaseStudy() {
     </>
   );
 }
-EOF
+
