@@ -299,6 +299,53 @@ export const projects: Project[] = [
   liveUrl:
     "https://jkkbr.github.io/rotaarota/",
 },
+  {
+  slug: "gerador-laudos-tecnicos",
+  title: "Gerador de Laudos Técnicos",
+  category: "Produtividade",
+  description:
+    "Aplicação configurável para criar Ordens de Serviço e laudos técnicos, cadastrar clientes e equipamentos, gerar PDF e manter histórico local.",
+  featured: true,
+  status: "Disponível",
+  technologies: [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "html2canvas",
+    "jsPDF",
+    "JSON",
+  ],
+  problem:
+    "Serviços técnicos autônomos precisam de documentação clara, mas criar Ordens de Serviço e laudos manualmente pode gerar documentos inconsistentes e dificultar o histórico dos atendimentos.",
+  solution:
+    "Uma aplicação executada no navegador para cadastrar clientes e equipamentos, documentar o atendimento, personalizar os dados profissionais e gerar um laudo em PDF.",
+  role:
+    "Definição do produto, organização do fluxo da OS, desenvolvimento, pré-visualização, histórico, geração de PDF, personalização, backup, testes e publicação.",
+  aiUse:
+    "Desenvolvimento assistido por IA, com definição do produto, testes funcionais, revisão dos documentos e validação humana.",
+  resources: [
+    "Ordem de Serviço",
+    "Até cinco equipamentos",
+    "Pré-visualização",
+    "Histórico local",
+    "Pesquisa",
+    "Geração de PDF",
+    "Impressão",
+    "Exportação TXT",
+    "Configuração profissional",
+    "Backup JSON",
+  ],
+  nextSteps: [
+    "Assinatura desenhada",
+    "Modelos de laudo",
+    "Cadastro reutilizável de clientes",
+    "Controle de status",
+    "Registro de peças",
+    "Testes automatizados",
+  ],
+  liveUrl:
+    "https://meulaudoos.vercel.app/",
+},
 ];
 
 export const getProjectBySlug = (slug: string) =>
