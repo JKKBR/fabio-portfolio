@@ -12,6 +12,7 @@ import { RoutePlannerCaseStudy } from "@/components/RoutePlannerCaseStudy";
 import { SpreadsheetCaseStudy } from "@/components/SpreadsheetCaseStudy";
 import { UsedProductPassportCaseStudy } from "@/components/UsedProductPassportCaseStudy";
 import { getProjectBySlug, projects } from "@/data/projects";
+import { TechnicalReportCaseStudy } from "@/components/TechnicalReportCaseStudy";
 import type { Project } from "@/types/project";
 
 type ProjectPageProps = {
@@ -172,6 +173,9 @@ function ProjectCaseStudy({
 
     case "rota-a-rota":
       return <RoutePlannerCaseStudy />;
+
+        case "gerador-laudos-tecnicos":
+    return <TechnicalReportCaseStudy />;
 
     default:
       return <GenericProjectCaseStudy project={project} />;
